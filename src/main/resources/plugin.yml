@@ -1,0 +1,6 @@
+name: PaleAuth
+version: 1.0.0
+main: ru.paledesire.paleauth.PaleAuth
+api-version: '26.3'
+author: PaleDesire
+description: Password registration and login for Paper 26.3
